@@ -1,0 +1,114 @@
+companies:
+
+  # ────────────────────────────────────────────
+  # Boîtes ciblées (déjà en contact ou en vue)
+  # ────────────────────────────────────────────
+
+  - name: HappyRobots
+    careers_url: https://jobs.ashbyhq.com/happyrobot.ai
+    ats: ashby
+    selector: "[data-testid='job-title'], h3.font-medium"
+    note: "FDE déjà postulé — surveille les nouvelles ouvertures"
+
+  - name: Dust
+    careers_url: https://jobs.ashbyhq.com/dust
+    ats: ashby
+    selector: "[data-testid='job-title'], h3.font-medium"
+    note: "Déjà en contact"
+
+  - name: IBM
+    careers_url: https://www.ibm.com/careers/search?field_keyword_08[0]=France
+    ats: custom
+    selector: ".job-title, h3.job-name, h4"
+    note: "Ancien employeur — stage IBM"
+
+  - name: Doctolib
+    careers_url: https://careers.doctolib.fr/jobs/
+    ats: custom
+    selector: "h3, .job-title"
+
+  - name: Relex Solutions
+    careers_url: https://boards.greenhouse.io/relex
+    ats: greenhouse
+    selector: ".posting-title, h2.posting-name"
+
+  - name: LumApps
+    careers_url: https://job.lumapps.com/jobs
+    ats: custom
+    selector: "h3, .job-title"
+
+  - name: Alpic
+    careers_url: https://alpic.ai/careers
+    ats: custom
+    selector: "h2, h3, .job-title"
+    note: "MCP-native cloud platform, Paris — très bon fit FDE/SE"
+
+  - name: Lightpanda
+    careers_url: https://lightpanda.io/jobs
+    ats: custom
+    selector: "h2, h3, .job-title"
+    note: "Headless browser en Zig, Paris"
+
+  # ────────────────────────────────────────────
+  # Greentech / BCorp 🌱
+  # ────────────────────────────────────────────
+
+  - name: "Sweep (BCorp 🌱)"
+    careers_url: https://jobs.lever.co/sweep
+    ats: lever
+    selector: ".posting-title h5"
+    note: "Carbon SaaS BCorp Paris — Solutions Engineer postés régulièrement"
+
+  - name: "Greenly (Greentech 🌱)"
+    careers_url: https://jobs.lever.co/greenly
+    ats: lever
+    selector: ".posting-title h5"
+    note: "Carbon footprint SaaS Paris"
+
+  - name: "Luko (BCorp 🌱)"
+    careers_url: https://jobs.lever.co/luko
+    ats: lever
+    selector: ".posting-title h5"
+    note: "Insurtech BCorp Paris"
+
+  # ────────────────────────────────────────────
+  # Paris AI / Dev tools — profil FDE très demandé
+  # ────────────────────────────────────────────
+
+  - name: Mistral AI
+    careers_url: https://jobs.lever.co/mistral
+    ats: lever
+    selector: ".posting-title h5"
+
+  - name: Hugging Face
+    careers_url: https://apply.workable.com/hugging-face/
+    ats: workable
+    selector: "h2.styles__JobTitle, .job-title"
+
+  - name: Contentsquare
+    careers_url: https://jobs.lever.co/contentsquare
+    ats: lever
+    selector: ".posting-title h5"
+
+  - name: Qonto
+    careers_url: https://jobs.lever.co/qonto
+    ats: lever
+    selector: ".posting-title h5"
+
+  - name: Spendesk
+    careers_url: https://jobs.lever.co/spendesk
+    ats: lever
+    selector: ".posting-title h5"
+
+  - name: Pennylane
+    careers_url: https://jobs.lever.co/pennylane
+    ats: lever
+    selector: ".posting-title h5"
+
+  # ────────────────────────────────────────────
+  # Ajoute tes boîtes ici
+  # ────────────────────────────────────────────
+  # - name: MaBoite
+  #   careers_url: https://maboite.com/careers
+  #   ats: custom
+  #   selector: ".job-title"
